@@ -26,7 +26,7 @@ Shared asset repo between Claude (creates assets) and Muse (implements in Roblox
 | Buildings (23, landmarks included) | Delivered v1 |
 | Environment (5) | Delivered v1 |
 | UI mockup boards (8 HTML) | Delivered v1 |
-| Audio | Needed |
+| Audio | Needed — spec ready in `Audio/AUDIO_SPEC.md` |
 | Textures | Needed |
 | Landmarks (Bell Tower, Bridge, Frozen Lake, Stable, Town Square Tree) | Delivered v1 |
 | Workshop variants (train, train + reindeer) | Delivered v1 |

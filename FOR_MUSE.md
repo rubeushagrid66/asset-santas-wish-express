@@ -151,5 +151,11 @@ the low-poly geometry without measuring the PNG. One stud is about 23px in the
 
 ## 9. What is not here yet
 
-Audio (music, foley, voice), textures and 3D GLB models. The folder READMEs for
-those still hold their specs.
+**Audio** — nothing in `Audio/` is filled. `Audio/AUDIO_SPEC.md` now lists every
+file to source: 4 music loops, 29 foley sounds, 13 voice lines, with formats,
+loudness targets, the adaptive-music behaviour to implement, a licence-note
+template and a priority order. Audio has to be recorded, commissioned or
+licensed; it cannot be generated here.
+
+**Textures and 3D GLB models.** The folder READMEs for those still hold their
+specs.
