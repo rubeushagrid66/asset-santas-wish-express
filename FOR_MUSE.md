@@ -3,7 +3,7 @@
 Start here. This file is the entry point for the implementer agent. Read it
 first, then `manifest.json`, then only the folder you are working in.
 
-Last updated: 2026-12-13. Asset set: **blocky v1** (166 assets).
+Last updated: 2026-12-13. Asset set: **blocky v1** (173 assets).
 
 ---
 
@@ -59,7 +59,7 @@ One JSON object. `assets` is a flat array; each entry looks like this:
 - `manifest.json` also carries `palette`, `style`, `outline`, `language` and
   `counts`.
 
-Current counts: 52 character files, 30 items, 23 UI icons, 23 buildings,
+Current counts: 52 character files, 37 items, 23 UI icons, 23 buildings,
 14 UI components, 8 mockup previews, 5 environment props.
 
 ## 4. Where things are
@@ -69,7 +69,7 @@ Current counts: 52 character files, 30 items, 23 UI icons, 23 buildings,
 | `UI/Icons/` | 23 UI icons | PNG 512, SVG beside it |
 | `UI/Panels/` | panel art (9-slice), button states, slots, progress bar | PNG 1024 / component sizes |
 | `UI/Mockups/` | the interactive HTML boards — see §5 | HTML + preview PNG |
-| `Items/<Item Name>/` | the 30 gift icons, named `item-<slug>-v1` | PNG 512 |
+| `Items/<Item Name>/` | the 37 gift icons, named `item-<slug>-v1` | PNG 512 |
 | `Character/<Name>/` | 12 children, each plain, `-happy`, `-portrait` | full body PNG 1024, portrait 512 |
 | `Character/Santa/<Variant>/` | `With Boot`, `Raincoat`, `With Sack`, `Without Sack` | same |
 | `Character/Elf Shopkeepers/`, `Character/Reindeer/` | 3 elves, 1 reindeer | PNG 1024 |

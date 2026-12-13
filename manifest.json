@@ -30,7 +30,7 @@
     "building": 23,
     "character": 52,
     "environment": 5,
-    "item": 30,
+    "item": 37,
     "reference": 4,
     "texture": 7,
     "ui": 23,
@@ -1563,6 +1563,23 @@
       ]
     },
     {
+      "id": "item-cupcake-v1",
+      "subject": "Cupcake",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Cupcake/item-cupcake-v1.png",
+      "svg": "Items/Cupcake/item-cupcake-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
       "id": "item-dollhouse-v1",
       "subject": "Dollhouse",
       "category": "item",
@@ -1597,6 +1614,40 @@
       ]
     },
     {
+      "id": "item-fox-plush-v1",
+      "subject": "Fox Plush",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Fox Plush/item-fox-plush-v1.png",
+      "svg": "Items/Fox Plush/item-fox-plush-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "item-fruitcake-v1",
+      "subject": "Fruitcake",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Fruitcake/item-fruitcake-v1.png",
+      "svg": "Items/Fruitcake/item-fruitcake-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
       "id": "item-gingerbread-box-v1",
       "subject": "Gingerbread Box",
       "category": "item",
@@ -1623,6 +1674,23 @@
       "style": "roblox-blocky",
       "png": "Items/Hot Cocoa Mug/item-hot-cocoa-mug-v1.png",
       "svg": "Items/Hot Cocoa Mug/item-hot-cocoa-mug-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "item-jump-rope-v1",
+      "subject": "Jump Rope",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Jump Rope/item-jump-rope-v1.png",
+      "svg": "Items/Jump Rope/item-jump-rope-v1.svg",
       "width": 512,
       "height": 512,
       "tags": [
@@ -1691,6 +1759,23 @@
       "style": "roblox-blocky",
       "png": "Items/Paint Brush Set/item-paint-brush-set-v1.png",
       "svg": "Items/Paint Brush Set/item-paint-brush-set-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "item-penguin-plush-v1",
+      "subject": "Penguin Plush",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Penguin Plush/item-penguin-plush-v1.png",
+      "svg": "Items/Penguin Plush/item-penguin-plush-v1.svg",
       "width": 512,
       "height": 512,
       "tags": [
@@ -1776,6 +1861,40 @@
       "style": "roblox-blocky",
       "png": "Items/Scarf/item-scarf-v1.png",
       "svg": "Items/Scarf/item-scarf-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "item-sketchbook-v1",
+      "subject": "Sketchbook",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Sketchbook/item-sketchbook-v1.png",
+      "svg": "Items/Sketchbook/item-sketchbook-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "item-sled-v1",
+      "subject": "Sled",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Sled/item-sled-v1.png",
+      "svg": "Items/Sled/item-sled-v1.svg",
       "width": 512,
       "height": 512,
       "tags": [
