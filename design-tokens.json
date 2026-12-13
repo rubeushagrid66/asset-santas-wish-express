@@ -1,0 +1,271 @@
+{
+ "name": "Santa's Wish Express",
+ "version": 1,
+ "color": {
+  "themes": [
+   {
+    "id": "light",
+    "name": "Day"
+   },
+   {
+    "id": "dark",
+    "name": "Night"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "snow",
+    "value": "#f6efe0",
+    "usage": "Light page ground and snow. Use as `surface` in the light theme and as text on `night`, `santa`, `pine` and `tray`."
+   },
+   {
+    "name": "paper",
+    "value": "#e3d6bc",
+    "usage": "Secondary ground for panels, stages and image backdrops, and paper-card fills. Pair with `ink` text."
+   },
+   {
+    "name": "night",
+    "value": "#2a3558",
+    "usage": "Night sky. Dark-theme `surface`, and the night backdrop behind Snowfall Village scenes. Text on it is `snow`."
+   },
+   {
+    "name": "sky",
+    "value": "#3e6fb0",
+    "usage": "Sky blue. Sports Corner shop colour and cool accents in scenes. Not for body text."
+   },
+   {
+    "name": "santa",
+    "value": "#d6362f",
+    "usage": "Santa red. Primary brand colour: coat, hat, main buttons. `snow` text on it reads at 4.1:1, so use it only for bold 19px+ labels."
+   },
+   {
+    "name": "santa-dark",
+    "value": "#a92320",
+    "usage": "Shadow side of `santa`. Facets, pressed buttons, folds."
+   },
+   {
+    "name": "pine",
+    "value": "#2e6b4a",
+    "usage": "Pine green. Doll and Plush shop colour, trees, wreaths, success states with a label or icon."
+   },
+   {
+    "name": "pine-dark",
+    "value": "#1e4a32",
+    "usage": "Shadow side of `pine`. Facets and pressed states."
+   },
+   {
+    "name": "lamp",
+    "value": "#f2b941",
+    "usage": "Lamp gold. Bakery shop colour, lit-window glow, stars, rewards. Use `ink` text on it."
+   },
+   {
+    "name": "lamp-soft",
+    "value": "#ffd166",
+    "usage": "Softer gold for highlights and glow around `lamp`. Use `ink` text on it."
+   },
+   {
+    "name": "ink",
+    "value": "#2b2118",
+    "usage": "Outline colour for every drawn shape and the main text colour on light grounds. Never replace it with pure black."
+   },
+   {
+    "name": "muted",
+    "value": "#54432f",
+    "usage": "Secondary text and captions on `snow` and `paper`."
+   },
+   {
+    "name": "wood",
+    "value": "#c89b6a",
+    "usage": "Wood, crates and sacks. Light side of wooden props."
+   },
+   {
+    "name": "wood-dark",
+    "value": "#7a4e31",
+    "usage": "Shadow side of `wood`. Beams, doors, plank edges."
+   },
+   {
+    "name": "tray",
+    "value": "#241a12",
+    "usage": "Item tray and dark UI wells (inventory tray, rucksack slots). Text on it is `snow`."
+   },
+   {
+    "name": "window",
+    "value": "#ffb84d",
+    "usage": "Warm lit-window fill. Use only for lit windows and lamp light inside buildings."
+   },
+   {
+    "name": "plum",
+    "value": "#7b4b94",
+    "usage": "Plum. Book and Art Nook shop colour. Keep for that shop and small accents."
+   },
+   {
+    "name": "surface",
+    "value": {
+     "light": "{snow}",
+     "dark": "{night}"
+    },
+    "usage": "Page and screen background. `text` and `text-muted` read on it in both themes."
+   },
+   {
+    "name": "surface-raised",
+    "value": {
+     "light": "{paper}",
+     "dark": "#36436b"
+    },
+    "usage": "Panels and cards on `surface`. `text` reads on it. The dark value is an addition for UI previews and is not in the original brief."
+   },
+   {
+    "name": "text",
+    "value": {
+     "light": "{ink}",
+     "dark": "{snow}"
+    },
+    "usage": "Main text on `surface` and `surface-raised`."
+   },
+   {
+    "name": "text-muted",
+    "value": {
+     "light": "{muted}",
+     "dark": "#c9bfa9"
+    },
+    "usage": "Secondary text on `surface` and `surface-raised`."
+   },
+   {
+    "name": "accent",
+    "value": {
+     "light": "{santa-dark}",
+     "dark": "#f2735e"
+    },
+    "usage": "Primary button fill and key highlights; the light value is `santa-dark` so text on it passes 4.5:1. Put `on-accent` text on it. The dark value is lightened so it stays visible on `night`."
+   },
+   {
+    "name": "on-accent",
+    "value": {
+     "light": "{snow}",
+     "dark": "{ink}"
+    },
+    "usage": "Text and icons on `accent` fills in both themes."
+   }
+  ]
+ },
+ "type": {
+  "fonts": [],
+  "families": {
+   "sans": "\"Fredoka\", \"Trebuchet MS\", system-ui, sans-serif"
+  },
+  "groups": [
+   {
+    "name": "Display",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "display",
+      "fontSize": "48px",
+      "lineHeight": "52px",
+      "fontWeight": 700,
+      "sample": "Santa's Wish Express",
+      "usage": "Screen titles and the logotype line. Proposed scale for UI mockups."
+     },
+     {
+      "name": "title",
+      "fontSize": "28px",
+      "lineHeight": "32px",
+      "fontWeight": 600,
+      "sample": "Prepare Gift",
+      "usage": "Panel and popup titles."
+     }
+    ]
+   },
+   {
+    "name": "Text",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "body",
+      "fontSize": "16px",
+      "lineHeight": "24px",
+      "fontWeight": 400,
+      "sample": "Pick up the doll and the teddy bear.",
+      "usage": "Body text and wishlist copy."
+     },
+     {
+      "name": "label",
+      "fontSize": "13px",
+      "lineHeight": "16px",
+      "fontWeight": 600,
+      "sample": "BELLS 1,240",
+      "usage": "Buttons, counters, tags. Never below 12px in game UI."
+     }
+    ]
+   }
+  ]
+ },
+ "spacing": {
+  "note": "Proposed steps for UI mockups; the original brief sets none.",
+  "tokens": [
+   {
+    "name": "space-1",
+    "value": "4px",
+    "usage": "Tight gaps between icon and label."
+   },
+   {
+    "name": "space-2",
+    "value": "8px",
+    "usage": "Gaps inside a button or chip."
+   },
+   {
+    "name": "space-3",
+    "value": "16px",
+    "usage": "Panel padding."
+   },
+   {
+    "name": "space-4",
+    "value": "24px",
+    "usage": "Gap between panels. Also the minimum margin of a 512px asset canvas."
+   },
+   {
+    "name": "space-5",
+    "value": "32px",
+    "usage": "Screen margins."
+   },
+   {
+    "name": "space-6",
+    "value": "48px",
+    "usage": "Section spacing."
+   }
+  ]
+ },
+ "radius": {
+  "note": "Proposed for UI mockups; drawn assets use their own faceted shapes.",
+  "tokens": [
+   {
+    "name": "radius-sm",
+    "value": "8px",
+    "usage": "Chips and small buttons."
+   },
+   {
+    "name": "radius-md",
+    "value": "14px",
+    "usage": "Buttons and slots."
+   },
+   {
+    "name": "radius-lg",
+    "value": "20px",
+    "usage": "Panels and popups."
+   }
+  ]
+ },
+ "shadow": {
+  "note": "Hard offset shadows, no blur.",
+  "tokens": [
+   {
+    "name": "shadow-hard",
+    "value": {
+     "light": "4px 4px 0 #2b2118",
+     "dark": "4px 4px 0 #14100c"
+    },
+    "usage": "Cards, buttons and drawn objects. Offset, never blurred."
+   }
+  ]
+ }
+}
