@@ -1,11 +1,12 @@
 {
   "project": "Santa's Wish Express",
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "styleBrief": "CLAUDE_BRIEF.md",
-  "style": "warm low-poly papercraft/felt, thick ink outlines, hard offset shadows",
+  "style": "Roblox blocky: chunky rectangular volumes, slightly rounded corners, thick ink outline, lighter top band and darker bottom band on every slab, hard offset shadow",
   "outline": "#2B2118",
   "language": "en",
-  "note": "Paths contain spaces; quote them. Newer versions use -v2 etc. and replace the older entry.",
+  "engine": "Roblox",
+  "note": "Paths contain spaces; quote them. The earlier papercraft illustrations are kept under Archive/papercraft/ and are not current.",
   "palette": {
     "snow": "#F6EFE0",
     "paper": "#E3D6BC",
@@ -25,188 +26,2355 @@
     "window": "#FFB84D",
     "plum": "#7B4B94"
   },
+  "counts": {
+    "building": 13,
+    "character": 46,
+    "environment": 5,
+    "item": 30,
+    "ui": 23,
+    "mockup": 6,
+    "ui-component": 14
+  },
   "assets": [
     {
-      "id": "house-variant-1-v1",
-      "subject": "house-variant-1",
-      "category": "building",
-      "view": "three-quarter",
-      "version": 1,
-      "status": "p0-style-proof",
-      "png": "Building/House Variant 1/house-variant-1-v1.png",
-      "svg": "Building/House Variant 1/house-variant-1-v1.svg",
-      "width": 1024,
-      "height": 1024,
-      "tags": [
-        "house",
-        "delivery",
-        "mia-home"
-      ]
-    },
-    {
-      "id": "workshop-front-v1",
-      "subject": "workshop",
+      "id": "bakery-front-v1",
+      "subject": "Bakery",
       "category": "building",
       "view": "front-elevation",
       "version": 1,
-      "status": "p0-style-proof",
-      "png": "Building/Workshop/workshop-front-v1.png",
-      "svg": "Building/Workshop/workshop-front-v1.svg",
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Bakery/bakery-front-v1.png",
+      "svg": "Building/Bakery/bakery-front-v1.svg",
       "width": 1024,
       "height": 768,
       "tags": [
-        "workshop",
-        "hub"
+        "building",
+        "shop"
       ]
     },
     {
-      "id": "workshop-v1",
-      "subject": "workshop",
+      "id": "bakery-v1",
+      "subject": "Bakery",
       "category": "building",
       "view": "three-quarter",
       "version": 1,
-      "status": "p0-style-proof",
-      "png": "Building/Workshop/workshop-v1.png",
-      "svg": "Building/Workshop/workshop-v1.svg",
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Bakery/bakery-v1.png",
+      "svg": "Building/Bakery/bakery-v1.svg",
       "width": 1024,
       "height": 1024,
       "tags": [
-        "workshop",
-        "hub"
+        "building",
+        "shop"
       ]
     },
     {
-      "id": "enzi-happy-v1",
-      "subject": "enzi",
-      "category": "character",
-      "view": "reaction",
+      "id": "book-and-art-nook-front-v1",
+      "subject": "Book & Art Nook",
+      "category": "building",
+      "view": "front-elevation",
       "version": 1,
-      "status": "p0-style-proof",
-      "png": "Character/Enzi/enzi-happy-v1.png",
-      "svg": "Character/Enzi/enzi-happy-v1.svg",
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Book & Art Nook/book-and-art-nook-front-v1.png",
+      "svg": "Building/Book & Art Nook/book-and-art-nook-front-v1.svg",
+      "width": 1024,
+      "height": 768,
+      "tags": [
+        "building",
+        "shop"
+      ]
+    },
+    {
+      "id": "book-and-art-nook-v1",
+      "subject": "Book & Art Nook",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Book & Art Nook/book-and-art-nook-v1.png",
+      "svg": "Building/Book & Art Nook/book-and-art-nook-v1.svg",
       "width": 1024,
       "height": 1024,
       "tags": [
-        "child",
-        "happy",
+        "building",
+        "shop"
+      ]
+    },
+    {
+      "id": "doll-and-plush-front-v1",
+      "subject": "Doll & Plush",
+      "category": "building",
+      "view": "front-elevation",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Doll & Plush/doll-and-plush-front-v1.png",
+      "svg": "Building/Doll & Plush/doll-and-plush-front-v1.svg",
+      "width": 1024,
+      "height": 768,
+      "tags": [
+        "building",
+        "shop"
+      ]
+    },
+    {
+      "id": "doll-and-plush-v1",
+      "subject": "Doll & Plush",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Doll & Plush/doll-and-plush-v1.png",
+      "svg": "Building/Doll & Plush/doll-and-plush-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "shop"
+      ]
+    },
+    {
+      "id": "house-variant-2-v1",
+      "subject": "House Variant 2",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/House Variant 2/house-variant-2-v1.png",
+      "svg": "Building/House Variant 2/house-variant-2-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "house",
         "delivery"
       ]
     },
     {
-      "id": "enzi-portrait-v1",
-      "subject": "enzi",
-      "category": "character",
-      "view": "portrait",
+      "id": "house-variant-3-v1",
+      "subject": "House Variant 3",
+      "category": "building",
+      "view": "three-quarter",
       "version": 1,
-      "status": "p0-style-proof",
-      "png": "Character/Enzi/enzi-portrait-v1.png",
-      "svg": "Character/Enzi/enzi-portrait-v1.svg",
-      "width": 512,
-      "height": 512,
-      "tags": [
-        "child",
-        "hud",
-        "dialogue"
-      ]
-    },
-    {
-      "id": "enzi-v1",
-      "subject": "enzi",
-      "category": "character",
-      "view": "full-body",
-      "version": 1,
-      "status": "p0-style-proof",
-      "png": "Character/Enzi/enzi-v1.png",
-      "svg": "Character/Enzi/enzi-v1.svg",
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/House Variant 3/house-variant-3-v1.png",
+      "svg": "Building/House Variant 3/house-variant-3-v1.svg",
       "width": 1024,
       "height": 1024,
       "tags": [
-        "child",
-        "neutral"
-      ]
-    },
-    {
-      "id": "mia-happy-v1",
-      "subject": "mia",
-      "category": "character",
-      "view": "reaction",
-      "version": 1,
-      "status": "p0-style-proof",
-      "png": "Character/Mia/mia-happy-v1.png",
-      "svg": "Character/Mia/mia-happy-v1.svg",
-      "width": 1024,
-      "height": 1024,
-      "tags": [
-        "child",
-        "happy",
+        "building",
+        "house",
         "delivery"
       ]
     },
     {
-      "id": "mia-portrait-v1",
-      "subject": "mia",
-      "category": "character",
-      "view": "portrait",
+      "id": "house-variant-4-v1",
+      "subject": "House Variant 4",
+      "category": "building",
+      "view": "three-quarter",
       "version": 1,
-      "status": "p0-style-proof",
-      "png": "Character/Mia/mia-portrait-v1.png",
-      "svg": "Character/Mia/mia-portrait-v1.svg",
-      "width": 512,
-      "height": 512,
-      "tags": [
-        "child",
-        "hud",
-        "dialogue"
-      ]
-    },
-    {
-      "id": "mia-v1",
-      "subject": "mia",
-      "category": "character",
-      "view": "full-body",
-      "version": 1,
-      "status": "p0-style-proof",
-      "png": "Character/Mia/mia-v1.png",
-      "svg": "Character/Mia/mia-v1.svg",
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/House Variant 4/house-variant-4-v1.png",
+      "svg": "Building/House Variant 4/house-variant-4-v1.svg",
       "width": 1024,
       "height": 1024,
       "tags": [
-        "child",
-        "neutral"
+        "building",
+        "house",
+        "delivery"
       ]
     },
     {
-      "id": "santa-with-boot-portrait-v1",
-      "subject": "santa",
-      "category": "character",
-      "view": "portrait",
+      "id": "sports-corner-front-v1",
+      "subject": "Sports Corner",
+      "category": "building",
+      "view": "front-elevation",
       "version": 1,
-      "status": "p0-style-proof",
-      "png": "Character/Santa/With Boot/santa-with-boot-portrait-v1.png",
-      "svg": "Character/Santa/With Boot/santa-with-boot-portrait-v1.svg",
-      "width": 512,
-      "height": 512,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Sports Corner/sports-corner-front-v1.png",
+      "svg": "Building/Sports Corner/sports-corner-front-v1.svg",
+      "width": 1024,
+      "height": 768,
       "tags": [
-        "santa",
-        "hud",
-        "dialogue"
+        "building",
+        "shop"
       ]
     },
     {
-      "id": "santa-with-boot-v1",
-      "subject": "santa",
-      "category": "character",
-      "view": "full-body",
+      "id": "sports-corner-v1",
+      "subject": "Sports Corner",
+      "category": "building",
+      "view": "three-quarter",
       "version": 1,
-      "status": "p0-style-proof",
-      "png": "Character/Santa/With Boot/santa-with-boot-v1.png",
-      "svg": "Character/Santa/With Boot/santa-with-boot-v1.svg",
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Sports Corner/sports-corner-v1.png",
+      "svg": "Building/Sports Corner/sports-corner-v1.svg",
       "width": 1024,
       "height": 1024,
       "tags": [
-        "santa",
-        "boot",
-        "hero"
+        "building",
+        "shop"
+      ]
+    },
+    {
+      "id": "toy-shop-front-v1",
+      "subject": "Toy Shop",
+      "category": "building",
+      "view": "front-elevation",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Toy Shop/toy-shop-front-v1.png",
+      "svg": "Building/Toy Shop/toy-shop-front-v1.svg",
+      "width": 1024,
+      "height": 768,
+      "tags": [
+        "building",
+        "shop"
+      ]
+    },
+    {
+      "id": "toy-shop-v1",
+      "subject": "Toy Shop",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Toy Shop/toy-shop-v1.png",
+      "svg": "Building/Toy Shop/toy-shop-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "shop"
+      ]
+    },
+    {
+      "id": "ava-happy-v1",
+      "subject": "Ava",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Ava/ava-happy-v1.png",
+      "svg": "Character/Ava/ava-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "ava-portrait-v1",
+      "subject": "Ava",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Ava/ava-portrait-v1.png",
+      "svg": "Character/Ava/ava-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "ava-v1",
+      "subject": "Ava",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Ava/ava-v1.png",
+      "svg": "Character/Ava/ava-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "elf-green-v1",
+      "subject": "Elf Shopkeepers",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Elf Shopkeepers/elf-green-v1.png",
+      "svg": "Character/Elf Shopkeepers/elf-green-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "elf",
+        "shopkeeper"
+      ]
+    },
+    {
+      "id": "elf-plum-v1",
+      "subject": "Elf Shopkeepers",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Elf Shopkeepers/elf-plum-v1.png",
+      "svg": "Character/Elf Shopkeepers/elf-plum-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "elf",
+        "shopkeeper"
+      ]
+    },
+    {
+      "id": "elf-red-v1",
+      "subject": "Elf Shopkeepers",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Elf Shopkeepers/elf-red-v1.png",
+      "svg": "Character/Elf Shopkeepers/elf-red-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "elf",
+        "shopkeeper"
+      ]
+    },
+    {
+      "id": "freya-happy-v1",
+      "subject": "Freya",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Freya/freya-happy-v1.png",
+      "svg": "Character/Freya/freya-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "freya-portrait-v1",
+      "subject": "Freya",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Freya/freya-portrait-v1.png",
+      "svg": "Character/Freya/freya-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "freya-v1",
+      "subject": "Freya",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Freya/freya-v1.png",
+      "svg": "Character/Freya/freya-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "kenji-happy-v1",
+      "subject": "Kenji",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Kenji/kenji-happy-v1.png",
+      "svg": "Character/Kenji/kenji-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "kenji-portrait-v1",
+      "subject": "Kenji",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Kenji/kenji-portrait-v1.png",
+      "svg": "Character/Kenji/kenji-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "kenji-v1",
+      "subject": "Kenji",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Kenji/kenji-v1.png",
+      "svg": "Character/Kenji/kenji-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "leo-happy-v1",
+      "subject": "Leo",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Leo/leo-happy-v1.png",
+      "svg": "Character/Leo/leo-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "leo-portrait-v1",
+      "subject": "Leo",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Leo/leo-portrait-v1.png",
+      "svg": "Character/Leo/leo-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "leo-v1",
+      "subject": "Leo",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Leo/leo-v1.png",
+      "svg": "Character/Leo/leo-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "luna-happy-v1",
+      "subject": "Luna",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Luna/luna-happy-v1.png",
+      "svg": "Character/Luna/luna-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "luna-portrait-v1",
+      "subject": "Luna",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Luna/luna-portrait-v1.png",
+      "svg": "Character/Luna/luna-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "luna-v1",
+      "subject": "Luna",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Luna/luna-v1.png",
+      "svg": "Character/Luna/luna-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "mateo-happy-v1",
+      "subject": "Mateo",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Mateo/mateo-happy-v1.png",
+      "svg": "Character/Mateo/mateo-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "mateo-portrait-v1",
+      "subject": "Mateo",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Mateo/mateo-portrait-v1.png",
+      "svg": "Character/Mateo/mateo-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "mateo-v1",
+      "subject": "Mateo",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Mateo/mateo-v1.png",
+      "svg": "Character/Mateo/mateo-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "noah-happy-v1",
+      "subject": "Noah",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Noah/noah-happy-v1.png",
+      "svg": "Character/Noah/noah-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "noah-portrait-v1",
+      "subject": "Noah",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Noah/noah-portrait-v1.png",
+      "svg": "Character/Noah/noah-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "noah-v1",
+      "subject": "Noah",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Noah/noah-v1.png",
+      "svg": "Character/Noah/noah-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "omar-happy-v1",
+      "subject": "Omar",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Omar/omar-happy-v1.png",
+      "svg": "Character/Omar/omar-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "omar-portrait-v1",
+      "subject": "Omar",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Omar/omar-portrait-v1.png",
+      "svg": "Character/Omar/omar-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "omar-v1",
+      "subject": "Omar",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Omar/omar-v1.png",
+      "svg": "Character/Omar/omar-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "priya-happy-v1",
+      "subject": "Priya",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Priya/priya-happy-v1.png",
+      "svg": "Character/Priya/priya-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "priya-portrait-v1",
+      "subject": "Priya",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Priya/priya-portrait-v1.png",
+      "svg": "Character/Priya/priya-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "priya-v1",
+      "subject": "Priya",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Priya/priya-v1.png",
+      "svg": "Character/Priya/priya-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "reindeer-v1",
+      "subject": "Reindeer",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Reindeer/reindeer-v1.png",
+      "svg": "Character/Reindeer/reindeer-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "reindeer"
+      ]
+    },
+    {
+      "id": "santa-raincoat-happy-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/Raincoat/santa-raincoat-happy-v1.png",
+      "svg": "Character/Santa/Raincoat/santa-raincoat-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-raincoat-portrait-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/Raincoat/santa-raincoat-portrait-v1.png",
+      "svg": "Character/Santa/Raincoat/santa-raincoat-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-raincoat-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/Raincoat/santa-raincoat-v1.png",
+      "svg": "Character/Santa/Raincoat/santa-raincoat-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-boot-happy-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/With Boot/santa-boot-happy-v1.png",
+      "svg": "Character/Santa/With Boot/santa-boot-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-boot-portrait-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/With Boot/santa-boot-portrait-v1.png",
+      "svg": "Character/Santa/With Boot/santa-boot-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-boot-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/With Boot/santa-boot-v1.png",
+      "svg": "Character/Santa/With Boot/santa-boot-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-sack-happy-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/With Sack/santa-sack-happy-v1.png",
+      "svg": "Character/Santa/With Sack/santa-sack-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-sack-portrait-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/With Sack/santa-sack-portrait-v1.png",
+      "svg": "Character/Santa/With Sack/santa-sack-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-sack-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/With Sack/santa-sack-v1.png",
+      "svg": "Character/Santa/With Sack/santa-sack-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-plain-happy-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/Without Sack/santa-plain-happy-v1.png",
+      "svg": "Character/Santa/Without Sack/santa-plain-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-plain-portrait-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/Without Sack/santa-plain-portrait-v1.png",
+      "svg": "Character/Santa/Without Sack/santa-plain-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "santa-plain-v1",
+      "subject": "Santa",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Santa/Without Sack/santa-plain-v1.png",
+      "svg": "Character/Santa/Without Sack/santa-plain-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "santa"
+      ]
+    },
+    {
+      "id": "sofia-happy-v1",
+      "subject": "Sofia",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Sofia/sofia-happy-v1.png",
+      "svg": "Character/Sofia/sofia-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "sofia-portrait-v1",
+      "subject": "Sofia",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Sofia/sofia-portrait-v1.png",
+      "svg": "Character/Sofia/sofia-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "sofia-v1",
+      "subject": "Sofia",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Sofia/sofia-v1.png",
+      "svg": "Character/Sofia/sofia-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "lamp-post-v1",
+      "subject": "Lamps",
+      "category": "environment",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Environment/Lamps/lamp-post-v1.png",
+      "svg": "Environment/Lamps/lamp-post-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "prop",
+        "environment"
+      ]
+    },
+    {
+      "id": "crate-v1",
+      "subject": "Props",
+      "category": "environment",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Environment/Props/crate-v1.png",
+      "svg": "Environment/Props/crate-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "prop",
+        "environment"
+      ]
+    },
+    {
+      "id": "fence-v1",
+      "subject": "Props",
+      "category": "environment",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Environment/Props/fence-v1.png",
+      "svg": "Environment/Props/fence-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "prop",
+        "environment"
+      ]
+    },
+    {
+      "id": "snowman-v1",
+      "subject": "Snow",
+      "category": "environment",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Environment/Snow/snowman-v1.png",
+      "svg": "Environment/Snow/snowman-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "prop",
+        "environment"
+      ]
+    },
+    {
+      "id": "tree-large-v1",
+      "subject": "Trees",
+      "category": "environment",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Environment/Trees/tree-large-v1.png",
+      "svg": "Environment/Trees/tree-large-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "prop",
+        "environment"
+      ]
+    },
+    {
+      "id": "baseball-glove-v1",
+      "subject": "Baseball Glove",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Baseball Glove/baseball-glove-v1.png",
+      "svg": "Items/Baseball Glove/baseball-glove-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "baseball-v1",
+      "subject": "Baseball",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Baseball/baseball-v1.png",
+      "svg": "Items/Baseball/baseball-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "basketball-v1",
+      "subject": "Basketball",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Basketball/basketball-v1.png",
+      "svg": "Items/Basketball/basketball-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "building-blocks-v1",
+      "subject": "Building Blocks",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Building Blocks/building-blocks-v1.png",
+      "svg": "Items/Building Blocks/building-blocks-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "bunny-plush-v1",
+      "subject": "Bunny Plush",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Bunny Plush/bunny-plush-v1.png",
+      "svg": "Items/Bunny Plush/bunny-plush-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "candy-cane-v1",
+      "subject": "Candy Cane",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Candy Cane/candy-cane-v1.png",
+      "svg": "Items/Candy Cane/candy-cane-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "cloth-doll-v1",
+      "subject": "Cloth Doll",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Cloth Doll/cloth-doll-v1.png",
+      "svg": "Items/Cloth Doll/cloth-doll-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "coloured-pencils-v1",
+      "subject": "Coloured Pencils",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Coloured Pencils/coloured-pencils-v1.png",
+      "svg": "Items/Coloured Pencils/coloured-pencils-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "cookies-v1",
+      "subject": "Cookies",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Cookies/cookies-v1.png",
+      "svg": "Items/Cookies/cookies-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "dollhouse-v1",
+      "subject": "Dollhouse",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Dollhouse/dollhouse-v1.png",
+      "svg": "Items/Dollhouse/dollhouse-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "drum-v1",
+      "subject": "Drum",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Drum/drum-v1.png",
+      "svg": "Items/Drum/drum-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "gingerbread-box-v1",
+      "subject": "Gingerbread Box",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Gingerbread Box/gingerbread-box-v1.png",
+      "svg": "Items/Gingerbread Box/gingerbread-box-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "hot-cocoa-mug-v1",
+      "subject": "Hot Cocoa Mug",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Hot Cocoa Mug/hot-cocoa-mug-v1.png",
+      "svg": "Items/Hot Cocoa Mug/hot-cocoa-mug-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "kite-v1",
+      "subject": "Kite",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Kite/kite-v1.png",
+      "svg": "Items/Kite/kite-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "mittens-v1",
+      "subject": "Mittens",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Mittens/mittens-v1.png",
+      "svg": "Items/Mittens/mittens-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "music-box-v1",
+      "subject": "Music Box",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Music Box/music-box-v1.png",
+      "svg": "Items/Music Box/music-box-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "paint-brush-set-v1",
+      "subject": "Paint Brush Set",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Paint Brush Set/paint-brush-set-v1.png",
+      "svg": "Items/Paint Brush Set/paint-brush-set-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "puzzle-v1",
+      "subject": "Puzzle",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Puzzle/puzzle-v1.png",
+      "svg": "Items/Puzzle/puzzle-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "rc-car-v1",
+      "subject": "RC Car",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/RC Car/rc-car-v1.png",
+      "svg": "Items/RC Car/rc-car-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "robot-v1",
+      "subject": "Robot",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Robot/robot-v1.png",
+      "svg": "Items/Robot/robot-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "roller-skates-v1",
+      "subject": "Roller Skates",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Roller Skates/roller-skates-v1.png",
+      "svg": "Items/Roller Skates/roller-skates-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "scarf-v1",
+      "subject": "Scarf",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Scarf/scarf-v1.png",
+      "svg": "Items/Scarf/scarf-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "snow-globe-v1",
+      "subject": "Snow Globe",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Snow Globe/snow-globe-v1.png",
+      "svg": "Items/Snow Globe/snow-globe-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "story-book-v1",
+      "subject": "Story Book",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Story Book/story-book-v1.png",
+      "svg": "Items/Story Book/story-book-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "teddy-bear-v1",
+      "subject": "Teddy Bear",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Teddy Bear/teddy-bear-v1.png",
+      "svg": "Items/Teddy Bear/teddy-bear-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "telescope-v1",
+      "subject": "Telescope",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Telescope/telescope-v1.png",
+      "svg": "Items/Telescope/telescope-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "toy-plane-v1",
+      "subject": "Toy Plane",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Toy Plane/toy-plane-v1.png",
+      "svg": "Items/Toy Plane/toy-plane-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "toy-train-v1",
+      "subject": "Toy Train",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Toy Train/toy-train-v1.png",
+      "svg": "Items/Toy Train/toy-train-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "watercolour-set-v1",
+      "subject": "Watercolour Set",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Watercolour Set/watercolour-set-v1.png",
+      "svg": "Items/Watercolour Set/watercolour-set-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "yo-yo-v1",
+      "subject": "Yo-yo",
+      "category": "item",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Items/Yo-yo/yo-yo-v1.png",
+      "svg": "Items/Yo-yo/yo-yo-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "gift",
+        "item"
+      ]
+    },
+    {
+      "id": "icon-basket-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-basket-v1.png",
+      "svg": "UI/Icons/icon-basket-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-bell-single-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-bell-single-v1.png",
+      "svg": "UI/Icons/icon-bell-single-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-bells-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-bells-v1.png",
+      "svg": "UI/Icons/icon-bells-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-check-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-check-v1.png",
+      "svg": "UI/Icons/icon-check-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-chevron-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-chevron-v1.png",
+      "svg": "UI/Icons/icon-chevron-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-close-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-close-v1.png",
+      "svg": "UI/Icons/icon-close-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-elf-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-elf-v1.png",
+      "svg": "UI/Icons/icon-elf-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-gift-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-gift-v1.png",
+      "svg": "UI/Icons/icon-gift-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-help-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-help-v1.png",
+      "svg": "UI/Icons/icon-help-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-home-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-home-v1.png",
+      "svg": "UI/Icons/icon-home-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-lock-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-lock-v1.png",
+      "svg": "UI/Icons/icon-lock-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-map-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-map-v1.png",
+      "svg": "UI/Icons/icon-map-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-music-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-music-v1.png",
+      "svg": "UI/Icons/icon-music-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-plus-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-plus-v1.png",
+      "svg": "UI/Icons/icon-plus-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-reindeer-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-reindeer-v1.png",
+      "svg": "UI/Icons/icon-reindeer-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-rucksack-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-rucksack-v1.png",
+      "svg": "UI/Icons/icon-rucksack-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-settings-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-settings-v1.png",
+      "svg": "UI/Icons/icon-settings-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-shop-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-shop-v1.png",
+      "svg": "UI/Icons/icon-shop-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-sleigh-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-sleigh-v1.png",
+      "svg": "UI/Icons/icon-sleigh-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-sound-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-sound-v1.png",
+      "svg": "UI/Icons/icon-sound-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-star-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-star-v1.png",
+      "svg": "UI/Icons/icon-star-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-timer-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-timer-v1.png",
+      "svg": "UI/Icons/icon-timer-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "icon-wishlist-v1",
+      "subject": "Icons",
+      "category": "ui",
+      "view": "icon",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Icons/icon-wishlist-v1.png",
+      "svg": "UI/Icons/icon-wishlist-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "icon",
+        "ui"
+      ]
+    },
+    {
+      "id": "hud-delivery-v1",
+      "subject": "Mockups",
+      "category": "mockup",
+      "view": "screen",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Mockups/hud-delivery-v1.png",
+      "svg": "UI/Mockups/hud-delivery-v1.svg",
+      "width": 1600,
+      "height": 900,
+      "tags": [
+        "hud",
+        "mockup",
+        "screen"
+      ]
+    },
+    {
+      "id": "hud-minigame-v1",
+      "subject": "Mockups",
+      "category": "mockup",
+      "view": "screen",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Mockups/hud-minigame-v1.png",
+      "svg": "UI/Mockups/hud-minigame-v1.svg",
+      "width": 1600,
+      "height": 900,
+      "tags": [
+        "hud",
+        "mockup",
+        "screen"
+      ]
+    },
+    {
+      "id": "hud-shop-v1",
+      "subject": "Mockups",
+      "category": "mockup",
+      "view": "screen",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Mockups/hud-shop-v1.png",
+      "svg": "UI/Mockups/hud-shop-v1.svg",
+      "width": 1600,
+      "height": 900,
+      "tags": [
+        "hud",
+        "mockup",
+        "screen"
+      ]
+    },
+    {
+      "id": "hud-upgrades-v1",
+      "subject": "Mockups",
+      "category": "mockup",
+      "view": "screen",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Mockups/hud-upgrades-v1.png",
+      "svg": "UI/Mockups/hud-upgrades-v1.svg",
+      "width": 1600,
+      "height": 900,
+      "tags": [
+        "hud",
+        "mockup",
+        "screen"
+      ]
+    },
+    {
+      "id": "hud-workshop-v1",
+      "subject": "Mockups",
+      "category": "mockup",
+      "view": "screen",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Mockups/hud-workshop-v1.png",
+      "svg": "UI/Mockups/hud-workshop-v1.svg",
+      "width": 1600,
+      "height": 900,
+      "tags": [
+        "hud",
+        "mockup",
+        "screen"
+      ]
+    },
+    {
+      "id": "hud-world-v1",
+      "subject": "Mockups",
+      "category": "mockup",
+      "view": "screen",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Mockups/hud-world-v1.png",
+      "svg": "UI/Mockups/hud-world-v1.svg",
+      "width": 1600,
+      "height": 900,
+      "tags": [
+        "hud",
+        "mockup",
+        "screen"
+      ]
+    },
+    {
+      "id": "button-neutral-idle-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/button-neutral-idle-v1.png",
+      "svg": "UI/Panels/button-neutral-idle-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "button-primary-disabled-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/button-primary-disabled-v1.png",
+      "svg": "UI/Panels/button-primary-disabled-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "button-primary-hover-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/button-primary-hover-v1.png",
+      "svg": "UI/Panels/button-primary-hover-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "button-primary-idle-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/button-primary-idle-v1.png",
+      "svg": "UI/Panels/button-primary-idle-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "button-primary-press-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/button-primary-press-v1.png",
+      "svg": "UI/Panels/button-primary-press-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "button-success-idle-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/button-success-idle-v1.png",
+      "svg": "UI/Panels/button-success-idle-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "panel-light-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/panel-light-v1.png",
+      "svg": "UI/Panels/panel-light-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "panel-night-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/panel-night-v1.png",
+      "svg": "UI/Panels/panel-night-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "panel-pine-header-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/panel-pine-header-v1.png",
+      "svg": "UI/Panels/panel-pine-header-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "panel-red-header-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/panel-red-header-v1.png",
+      "svg": "UI/Panels/panel-red-header-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "panel-tray-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/panel-tray-v1.png",
+      "svg": "UI/Panels/panel-tray-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "progress-bar-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/progress-bar-v1.png",
+      "svg": "UI/Panels/progress-bar-v1.svg",
+      "width": 740,
+      "height": 132,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "slot-empty-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/slot-empty-v1.png",
+      "svg": "UI/Panels/slot-empty-v1.svg",
+      "width": 260,
+      "height": 260,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "slot-filled-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/slot-filled-v1.png",
+      "svg": "UI/Panels/slot-filled-v1.svg",
+      "width": 260,
+      "height": 260,
+      "tags": [
+        "panel",
+        "ui"
       ]
     }
   ]

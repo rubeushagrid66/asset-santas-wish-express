@@ -9,6 +9,20 @@ Repo: `asset-santas-wish-express` (private). Title: **Asset Santa's Wish Express
 
 ---
 
+## 0. Style direction (current)
+
+All art is **Roblox blocky**: chunky rectangular volumes with slightly rounded
+corners, a thick `ink` outline, a lighter band across the top of every slab and a
+darker band across the bottom, and a hard offset shadow. Characters are built from
+stacked boxes like a Roblox avatar (box head, box torso, box limbs). Palette and
+naming are unchanged.
+
+The earlier soft papercraft illustrations are kept under `Archive/papercraft/` for
+reference only. Do not build on them.
+
+Read `manifest.json` at the repo root to find any asset by id, subject, category,
+view or tag.
+
 ## 1. The game in one paragraph
 
 **Santa's Wish Express** is a kid-friendly Roblox Christmas game (target age 5–40,
