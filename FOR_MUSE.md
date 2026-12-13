@@ -3,7 +3,7 @@
 Start here. This file is the entry point for the implementer agent. Read it
 first, then `manifest.json`, then only the folder you are working in.
 
-Last updated: 2026-12-13. Asset set: **blocky v1** (155 assets).
+Last updated: 2026-12-13. Asset set: **blocky v1** (166 assets).
 
 ---
 
@@ -75,6 +75,8 @@ Current counts: 52 character files, 30 items, 23 UI icons, 23 buildings,
 | `Character/Elf Shopkeepers/`, `Character/Reindeer/` | 3 elves, 1 reindeer | PNG 1024 |
 | `Building/` | workshop (3 variants), 4 houses, 5 shops, 5 landmarks | PNG 1024 three-quarter, 1024x768 front elevation |
 | `Environment/` | tree, lamp post, snowman, fence, crate | PNG 512 |
+| `Textures/` | 7 seamless tiles: snow, path, wood, paper, felt, ice, knit | PNG 512, SVG beside it |
+| `Reference/` | 4 style boards: key art, character lineup, building lineup, colour and shape sheet | PNG 1920 wide |
 | `Reference/Current State/` | screenshots of the live game, base64 encoded | decode before viewing |
 | `Archive/papercraft/` | the old style, reference only | — |
 
@@ -157,5 +159,9 @@ loudness targets, the adaptive-music behaviour to implement, a licence-note
 template and a priority order. Audio has to be recorded, commissioned or
 licensed; it cannot be generated here.
 
-**Textures and 3D GLB models.** The folder READMEs for those still hold their
-specs.
+**Textures are done** — 7 seamless 512 tiles in `Textures/`, with tiling advice
+in its README. **Reference boards are done** — 4 style boards in `Reference/`,
+including a colour and shape sheet with every token, hex and role.
+
+**3D GLB models** are the only art left. The landmark `part-spec.md` files cover
+the geometry for those in studs.

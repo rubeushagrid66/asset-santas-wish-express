@@ -27,8 +27,8 @@ Shared asset repo between Claude (creates assets) and Muse (implements in Roblox
 | Environment (5) | Delivered v1 |
 | UI mockup boards (8 HTML) | Delivered v1 |
 | Audio | Needed — spec ready in `Audio/AUDIO_SPEC.md` |
-| Textures | Needed |
+| Textures (7 seamless tiles) | Delivered v1 |
 | Landmarks (Bell Tower, Bridge, Frozen Lake, Stable, Town Square Tree) | Delivered v1 |
 | Workshop variants (train, train + reindeer) | Delivered v1 |
 
-155 assets. Index: [`manifest.json`](manifest.json). Tokens: [`design-tokens.json`](design-tokens.json).
+166 assets. Index: [`manifest.json`](manifest.json). Tokens: [`design-tokens.json`](design-tokens.json).

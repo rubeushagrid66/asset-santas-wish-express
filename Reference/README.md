@@ -1,21 +1,15 @@
-# Reference
+# Reference boards
 
-## Asset needed
-Moodboards, style references, approved examples
+Style boards that lock the look. These guide the Roblox rebuild; they are not
+in-game assets.
 
-## Style
-Warm low-poly papercraft/felt, hand-crafted, organic imperfection. Palette: ink #2B2118, red #D6362F, gold #F2B941, cream #F6EFE0, pine green, sky blue, wood brown. Thick ink outline, hard shadow, no generic/AI look. English labels only.
+| File | Size | What it shows |
+|---|---|---|
+| `reference-village-night-v1.png` | 1920x1080 | key art: Snowfall Village at night, with the workshop, shops, the town square tree, lamp posts, Santa and two children |
+| `reference-character-lineup-v1.png` | 1920x1080 | every character side by side on one baseline, so proportions can be compared |
+| `reference-building-lineup-v1.png` | 1920x1080 | the workshop, five shops, houses and landmarks side by side, so silhouettes can be compared |
+| `reference-colour-script-v1.png` | 1920x1360 | the full palette with hex and role, the type scale, the shape language (light top band, dark bottom band, hard offset shadow, the radius set) and the icon and item scale |
 
-## Format
-PNG 1024 reference + notes
+Each board has its SVG source beside it.
 
-## Naming
-kebab-case, e.g. `workshop-with-train-v1.png`, `santa-with-boot-v1.glb`. Version suffix `-v1`, `-v2` on revisions. Keep source file (SVG/BLEND) beside export when possible.
-
-## Acceptance criteria
-- Spacing proportional, balanced, never cramped; generous padding inside containers
-- No clipped strokes at container/canvas edges
-- Text/icon contrast strong and readable on phone (portrait + landscape + desktop)
-- Custom thematic icon/art for every action, interactive states where relevant (idle/hover/press/disabled)
-- Silhouette readable at small size (96px and 32px for icons)
-- Original work only, no copied assets
+`Current State/` holds screenshots of the live game for comparison.

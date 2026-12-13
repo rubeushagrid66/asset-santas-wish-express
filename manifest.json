@@ -31,6 +31,8 @@
     "character": 52,
     "environment": 5,
     "item": 30,
+    "reference": 4,
+    "texture": 7,
     "ui": 23,
     "mockup": 8,
     "ui-component": 14
@@ -1915,6 +1917,200 @@
       "tags": [
         "gift",
         "item"
+      ]
+    },
+    {
+      "id": "reference-building-lineup-v1",
+      "subject": "building-lineup",
+      "category": "reference",
+      "view": "board",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Reference/reference-building-lineup-v1.png",
+      "svg": "Reference/reference-building-lineup-v1.svg",
+      "width": 1920,
+      "height": 1080,
+      "tags": [
+        "reference",
+        "style-board"
+      ]
+    },
+    {
+      "id": "reference-character-lineup-v1",
+      "subject": "character-lineup",
+      "category": "reference",
+      "view": "board",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Reference/reference-character-lineup-v1.png",
+      "svg": "Reference/reference-character-lineup-v1.svg",
+      "width": 1920,
+      "height": 1080,
+      "tags": [
+        "reference",
+        "style-board"
+      ]
+    },
+    {
+      "id": "reference-colour-script-v1",
+      "subject": "colour-script",
+      "category": "reference",
+      "view": "board",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Reference/reference-colour-script-v1.png",
+      "svg": "Reference/reference-colour-script-v1.svg",
+      "width": 1920,
+      "height": 1360,
+      "tags": [
+        "reference",
+        "style-board"
+      ]
+    },
+    {
+      "id": "reference-village-night-v1",
+      "subject": "village-night",
+      "category": "reference",
+      "view": "board",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Reference/reference-village-night-v1.png",
+      "svg": "Reference/reference-village-night-v1.svg",
+      "width": 1920,
+      "height": 1080,
+      "tags": [
+        "reference",
+        "style-board"
+      ]
+    },
+    {
+      "id": "texture-felt-red-v1",
+      "subject": "felt-red",
+      "category": "texture",
+      "view": "tile",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Textures/texture-felt-red-v1.png",
+      "svg": "Textures/texture-felt-red-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "texture",
+        "tileable",
+        "seamless"
+      ]
+    },
+    {
+      "id": "texture-ice-surface-v1",
+      "subject": "ice-surface",
+      "category": "texture",
+      "view": "tile",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Textures/texture-ice-surface-v1.png",
+      "svg": "Textures/texture-ice-surface-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "texture",
+        "tileable",
+        "seamless"
+      ]
+    },
+    {
+      "id": "texture-knit-pine-v1",
+      "subject": "knit-pine",
+      "category": "texture",
+      "view": "tile",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Textures/texture-knit-pine-v1.png",
+      "svg": "Textures/texture-knit-pine-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "texture",
+        "tileable",
+        "seamless"
+      ]
+    },
+    {
+      "id": "texture-paper-grain-v1",
+      "subject": "paper-grain",
+      "category": "texture",
+      "view": "tile",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Textures/texture-paper-grain-v1.png",
+      "svg": "Textures/texture-paper-grain-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "texture",
+        "tileable",
+        "seamless"
+      ]
+    },
+    {
+      "id": "texture-snow-ground-v1",
+      "subject": "snow-ground",
+      "category": "texture",
+      "view": "tile",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Textures/texture-snow-ground-v1.png",
+      "svg": "Textures/texture-snow-ground-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "texture",
+        "tileable",
+        "seamless"
+      ]
+    },
+    {
+      "id": "texture-snow-path-v1",
+      "subject": "snow-path",
+      "category": "texture",
+      "view": "tile",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Textures/texture-snow-path-v1.png",
+      "svg": "Textures/texture-snow-path-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "texture",
+        "tileable",
+        "seamless"
+      ]
+    },
+    {
+      "id": "texture-wood-planks-v1",
+      "subject": "wood-planks",
+      "category": "texture",
+      "view": "tile",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Textures/texture-wood-planks-v1.png",
+      "svg": "Textures/texture-wood-planks-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "texture",
+        "tileable",
+        "seamless"
       ]
     },
     {
