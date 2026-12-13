@@ -27,8 +27,8 @@
     "plum": "#7B4B94"
   },
   "counts": {
-    "building": 13,
-    "character": 46,
+    "building": 16,
+    "character": 52,
     "environment": 5,
     "item": 30,
     "ui": 23,
@@ -136,6 +136,24 @@
       "tags": [
         "building",
         "shop"
+      ]
+    },
+    {
+      "id": "house-variant-1-v1",
+      "subject": "House Variant 1",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/House Variant 1/house-variant-1-v1.png",
+      "svg": "Building/House Variant 1/house-variant-1-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "house",
+        "delivery"
       ]
     },
     {
@@ -261,6 +279,42 @@
       ]
     },
     {
+      "id": "workshop-front-v1",
+      "subject": "Workshop",
+      "category": "building",
+      "view": "front-elevation",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Workshop/workshop-front-v1.png",
+      "svg": "Building/Workshop/workshop-front-v1.svg",
+      "width": 1024,
+      "height": 768,
+      "tags": [
+        "building",
+        "workshop",
+        "hub"
+      ]
+    },
+    {
+      "id": "workshop-v1",
+      "subject": "Workshop",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Workshop/workshop-v1.png",
+      "svg": "Building/Workshop/workshop-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "workshop",
+        "hub"
+      ]
+    },
+    {
       "id": "ava-happy-v1",
       "subject": "Ava",
       "category": "character",
@@ -363,6 +417,57 @@
         "character",
         "elf",
         "shopkeeper"
+      ]
+    },
+    {
+      "id": "enzi-happy-v1",
+      "subject": "Enzi",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Enzi/enzi-happy-v1.png",
+      "svg": "Character/Enzi/enzi-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "enzi-portrait-v1",
+      "subject": "Enzi",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Enzi/enzi-portrait-v1.png",
+      "svg": "Character/Enzi/enzi-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "enzi-v1",
+      "subject": "Enzi",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Enzi/enzi-v1.png",
+      "svg": "Character/Enzi/enzi-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
       ]
     },
     {
@@ -613,6 +718,57 @@
       "style": "roblox-blocky",
       "png": "Character/Mateo/mateo-v1.png",
       "svg": "Character/Mateo/mateo-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "mia-happy-v1",
+      "subject": "Mia",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Mia/mia-happy-v1.png",
+      "svg": "Character/Mia/mia-happy-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "mia-portrait-v1",
+      "subject": "Mia",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Mia/mia-portrait-v1.png",
+      "svg": "Character/Mia/mia-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "character",
+        "child"
+      ]
+    },
+    {
+      "id": "mia-v1",
+      "subject": "Mia",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Character/Mia/mia-v1.png",
+      "svg": "Character/Mia/mia-v1.svg",
       "width": 512,
       "height": 512,
       "tags": [
