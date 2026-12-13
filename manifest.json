@@ -1,0 +1,213 @@
+{
+  "project": "Santa's Wish Express",
+  "schemaVersion": 1,
+  "styleBrief": "CLAUDE_BRIEF.md",
+  "style": "warm low-poly papercraft/felt, thick ink outlines, hard offset shadows",
+  "outline": "#2B2118",
+  "language": "en",
+  "note": "Paths contain spaces; quote them. Newer versions use -v2 etc. and replace the older entry.",
+  "palette": {
+    "snow": "#F6EFE0",
+    "paper": "#E3D6BC",
+    "night": "#2A3558",
+    "sky": "#3E6FB0",
+    "santa": "#D6362F",
+    "santaDark": "#A92320",
+    "pine": "#2E6B4A",
+    "pineDark": "#1E4A32",
+    "lamp": "#F2B941",
+    "lampSoft": "#FFD166",
+    "ink": "#2B2118",
+    "muted": "#54432F",
+    "wood": "#C89B6A",
+    "woodDark": "#7A4E31",
+    "tray": "#241A12",
+    "window": "#FFB84D",
+    "plum": "#7B4B94"
+  },
+  "assets": [
+    {
+      "id": "house-variant-1-v1",
+      "subject": "house-variant-1",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Building/House Variant 1/house-variant-1-v1.png",
+      "svg": "Building/House Variant 1/house-variant-1-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "house",
+        "delivery",
+        "mia-home"
+      ]
+    },
+    {
+      "id": "workshop-front-v1",
+      "subject": "workshop",
+      "category": "building",
+      "view": "front-elevation",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Building/Workshop/workshop-front-v1.png",
+      "svg": "Building/Workshop/workshop-front-v1.svg",
+      "width": 1024,
+      "height": 768,
+      "tags": [
+        "workshop",
+        "hub"
+      ]
+    },
+    {
+      "id": "workshop-v1",
+      "subject": "workshop",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Building/Workshop/workshop-v1.png",
+      "svg": "Building/Workshop/workshop-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "workshop",
+        "hub"
+      ]
+    },
+    {
+      "id": "enzi-happy-v1",
+      "subject": "enzi",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Character/Enzi/enzi-happy-v1.png",
+      "svg": "Character/Enzi/enzi-happy-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "child",
+        "happy",
+        "delivery"
+      ]
+    },
+    {
+      "id": "enzi-portrait-v1",
+      "subject": "enzi",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Character/Enzi/enzi-portrait-v1.png",
+      "svg": "Character/Enzi/enzi-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "child",
+        "hud",
+        "dialogue"
+      ]
+    },
+    {
+      "id": "enzi-v1",
+      "subject": "enzi",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Character/Enzi/enzi-v1.png",
+      "svg": "Character/Enzi/enzi-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "child",
+        "neutral"
+      ]
+    },
+    {
+      "id": "mia-happy-v1",
+      "subject": "mia",
+      "category": "character",
+      "view": "reaction",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Character/Mia/mia-happy-v1.png",
+      "svg": "Character/Mia/mia-happy-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "child",
+        "happy",
+        "delivery"
+      ]
+    },
+    {
+      "id": "mia-portrait-v1",
+      "subject": "mia",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Character/Mia/mia-portrait-v1.png",
+      "svg": "Character/Mia/mia-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "child",
+        "hud",
+        "dialogue"
+      ]
+    },
+    {
+      "id": "mia-v1",
+      "subject": "mia",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Character/Mia/mia-v1.png",
+      "svg": "Character/Mia/mia-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "child",
+        "neutral"
+      ]
+    },
+    {
+      "id": "santa-with-boot-portrait-v1",
+      "subject": "santa",
+      "category": "character",
+      "view": "portrait",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Character/Santa/With Boot/santa-with-boot-portrait-v1.png",
+      "svg": "Character/Santa/With Boot/santa-with-boot-portrait-v1.svg",
+      "width": 512,
+      "height": 512,
+      "tags": [
+        "santa",
+        "hud",
+        "dialogue"
+      ]
+    },
+    {
+      "id": "santa-with-boot-v1",
+      "subject": "santa",
+      "category": "character",
+      "view": "full-body",
+      "version": 1,
+      "status": "p0-style-proof",
+      "png": "Character/Santa/With Boot/santa-with-boot-v1.png",
+      "svg": "Character/Santa/With Boot/santa-with-boot-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "santa",
+        "boot",
+        "hero"
+      ]
+    }
+  ]
+}
