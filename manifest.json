@@ -27,7 +27,7 @@
     "plum": "#7B4B94"
   },
   "counts": {
-    "building": 16,
+    "building": 23,
     "character": 52,
     "environment": 5,
     "item": 30,
@@ -71,6 +71,23 @@
       ]
     },
     {
+      "id": "bell-tower-v1",
+      "subject": "Bell Tower",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Bell Tower/bell-tower-v1.png",
+      "svg": "Building/Bell Tower/bell-tower-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "shop"
+      ]
+    },
+    {
       "id": "book-and-art-nook-front-v1",
       "subject": "Book & Art Nook",
       "category": "building",
@@ -105,6 +122,23 @@
       ]
     },
     {
+      "id": "bridge-v1",
+      "subject": "Bridge",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Bridge/bridge-v1.png",
+      "svg": "Building/Bridge/bridge-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "shop"
+      ]
+    },
+    {
       "id": "doll-and-plush-front-v1",
       "subject": "Doll & Plush",
       "category": "building",
@@ -131,6 +165,23 @@
       "style": "roblox-blocky",
       "png": "Building/Doll & Plush/doll-and-plush-v1.png",
       "svg": "Building/Doll & Plush/doll-and-plush-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "shop"
+      ]
+    },
+    {
+      "id": "frozen-lake-v1",
+      "subject": "Frozen Lake",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Frozen Lake/frozen-lake-v1.png",
+      "svg": "Building/Frozen Lake/frozen-lake-v1.svg",
       "width": 1024,
       "height": 1024,
       "tags": [
@@ -245,6 +296,40 @@
       ]
     },
     {
+      "id": "stable-v1",
+      "subject": "Stable",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Stable/stable-v1.png",
+      "svg": "Building/Stable/stable-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "shop"
+      ]
+    },
+    {
+      "id": "town-square-tree-v1",
+      "subject": "Town Square Tree",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Town Square Tree/town-square-tree-v1.png",
+      "svg": "Building/Town Square Tree/town-square-tree-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "shop"
+      ]
+    },
+    {
       "id": "toy-shop-front-v1",
       "subject": "Toy Shop",
       "category": "building",
@@ -276,6 +361,42 @@
       "tags": [
         "building",
         "shop"
+      ]
+    },
+    {
+      "id": "workshop-with-train-and-reindeer-v1",
+      "subject": "Workshop",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Workshop/With Train & Reindeer/workshop-with-train-and-reindeer-v1.png",
+      "svg": "Building/Workshop/With Train & Reindeer/workshop-with-train-and-reindeer-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "workshop",
+        "hub"
+      ]
+    },
+    {
+      "id": "workshop-with-train-v1",
+      "subject": "Workshop",
+      "category": "building",
+      "view": "three-quarter",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "Building/Workshop/With Train/workshop-with-train-v1.png",
+      "svg": "Building/Workshop/With Train/workshop-with-train-v1.svg",
+      "width": 1024,
+      "height": 1024,
+      "tags": [
+        "building",
+        "workshop",
+        "hub"
       ]
     },
     {

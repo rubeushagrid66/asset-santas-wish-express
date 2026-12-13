@@ -3,7 +3,7 @@
 Start here. This file is the entry point for the implementer agent. Read it
 first, then `manifest.json`, then only the folder you are working in.
 
-Last updated: 2026-12-13. Asset set: **blocky v1** (148 assets).
+Last updated: 2026-12-13. Asset set: **blocky v1** (155 assets).
 
 ---
 
@@ -59,7 +59,7 @@ One JSON object. `assets` is a flat array; each entry looks like this:
 - `manifest.json` also carries `palette`, `style`, `outline`, `language` and
   `counts`.
 
-Current counts: 52 character files, 30 items, 23 UI icons, 16 buildings,
+Current counts: 52 character files, 30 items, 23 UI icons, 23 buildings,
 14 UI components, 8 mockup previews, 5 environment props.
 
 ## 4. Where things are
@@ -73,7 +73,7 @@ Current counts: 52 character files, 30 items, 23 UI icons, 16 buildings,
 | `Character/<Name>/` | 12 children, each plain, `-happy`, `-portrait` | full body PNG 1024, portrait 512 |
 | `Character/Santa/<Variant>/` | `With Boot`, `Raincoat`, `With Sack`, `Without Sack` | same |
 | `Character/Elf Shopkeepers/`, `Character/Reindeer/` | 3 elves, 1 reindeer | PNG 1024 |
-| `Building/` | workshop, 4 houses, 5 shops | PNG 1024 three-quarter, 1024x768 front elevation |
+| `Building/` | workshop (3 variants), 4 houses, 5 shops, 5 landmarks | PNG 1024 three-quarter, 1024x768 front elevation |
 | `Environment/` | tree, lamp post, snowman, fence, crate | PNG 512 |
 | `Reference/Current State/` | screenshots of the live game, base64 encoded | decode before viewing |
 | `Archive/papercraft/` | the old style, reference only | — |
@@ -137,9 +137,19 @@ Read against `Reference/Current State/`:
 - No phone portrait or phone landscape captures exist in `Current State/` yet.
   When you capture them, the boards above are what to compare against.
 
-## 8. What is not here yet
+## 8. Landmarks and part specs
 
-Audio (music, foley, voice), textures, 3D GLB models, the remaining landmark
-buildings (Bell Tower, Bridge, Frozen Lake, Stable, Town Square Tree) and the
-workshop train and reindeer variants. Folder READMEs for those still hold their
-specs.
+The five landmarks are in: `Building/Bell Tower`, `Building/Bridge`,
+`Building/Frozen Lake`, `Building/Stable`, `Building/Town Square Tree`. The two
+workshop variants are in `Building/Workshop/With Train` and
+`Building/Workshop/With Train & Reindeer`.
+
+Each of those seven folders has a `part-spec.md` beside the art: a table of
+parts with sizes in studs and the exact palette hex for each, so you can build
+the low-poly geometry without measuring the PNG. One stud is about 23px in the
+1024 reference.
+
+## 9. What is not here yet
+
+Audio (music, foley, voice), textures and 3D GLB models. The folder READMEs for
+those still hold their specs.
