@@ -165,3 +165,6 @@ including a colour and shape sheet with every token, hex and role.
 
 **3D GLB models** are the only art left. The landmark `part-spec.md` files cover
 the geometry for those in studs.
+
+## Blank UI kit (UI/Panels/Blank)
+Label-free, 9-sliceable button/progress sprites used by the game (`ArtUIKit`): primary, primary-press, neutral, success, disabled, cream buttons plus `progress-track-v1` / `progress-fill-v1`. Draw text in code on top of them; never bake labels into sliceable art.

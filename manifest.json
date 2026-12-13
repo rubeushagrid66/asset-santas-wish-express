@@ -35,7 +35,7 @@
     "texture": 7,
     "ui": 23,
     "mockup": 8,
-    "ui-component": 14
+    "ui-component": 22
   },
   "assets": [
     {
@@ -2765,6 +2765,142 @@
         "hud",
         "mockup",
         "screen"
+      ]
+    },
+    {
+      "id": "button-cream-blank-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/Blank/button-cream-blank-v1.png",
+      "svg": "UI/Panels/Blank/button-cream-blank-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "button-disabled-blank-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/Blank/button-disabled-blank-v1.png",
+      "svg": "UI/Panels/Blank/button-disabled-blank-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "button-neutral-blank-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/Blank/button-neutral-blank-v1.png",
+      "svg": "UI/Panels/Blank/button-neutral-blank-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "button-primary-blank-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/Blank/button-primary-blank-v1.png",
+      "svg": "UI/Panels/Blank/button-primary-blank-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "button-primary-press-blank-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/Blank/button-primary-press-blank-v1.png",
+      "svg": "UI/Panels/Blank/button-primary-press-blank-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "button-success-blank-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/Blank/button-success-blank-v1.png",
+      "svg": "UI/Panels/Blank/button-success-blank-v1.svg",
+      "width": 600,
+      "height": 236,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "progress-fill-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/Blank/progress-fill-v1.png",
+      "svg": "UI/Panels/Blank/progress-fill-v1.svg",
+      "width": 340,
+      "height": 112,
+      "tags": [
+        "panel",
+        "ui"
+      ]
+    },
+    {
+      "id": "progress-track-v1",
+      "subject": "Panels",
+      "category": "ui-component",
+      "view": "component",
+      "version": 1,
+      "status": "blocky-v1",
+      "style": "roblox-blocky",
+      "png": "UI/Panels/Blank/progress-track-v1.png",
+      "svg": "UI/Panels/Blank/progress-track-v1.svg",
+      "width": 740,
+      "height": 132,
+      "tags": [
+        "panel",
+        "ui"
       ]
     },
     {
