@@ -19,3 +19,8 @@ kebab-case, e.g. `workshop-with-train-v1.png`, `santa-with-boot-v1.glb`. Version
 - Custom thematic icon/art for every action, interactive states where relevant (idle/hover/press/disabled)
 - Silhouette readable at small size (96px and 32px for icons)
 - Original work only, no copied assets
+
+## Delivered v1 (P0 style proof)
+- `mia-v1.png/.svg` idle (teddy tucked in arm), `mia-happy-v1.png/.svg` reaction pose (teddy raised), `mia-portrait-v1.png/.svg` 512 circle.
+- Choices: red bow + red scarf, pine-green coat, navy trousers, red boots, two pigtails. Skin #EDB98F, hair #4A2F1E.
+- Side/back views and GLB not done in P0.

@@ -19,3 +19,7 @@ kebab-case, e.g. `workshop-with-train-v1.png`, `santa-with-boot-v1.glb`. Version
 - Custom thematic icon/art for every action, interactive states where relevant (idle/hover/press/disabled)
 - Silhouette readable at small size (96px and 32px for icons)
 - Original work only, no copied assets
+
+## Delivered v1 (P0 style proof, Mia's house)
+- `house-variant-1-v1.png/.svg` 3/4 view 1024x1024.
+- Choices: rose-pink walls (tint of santa red), pine-green steep gable roof with a small dormer, round attic window, one big arched warm window for the child (with flower box), wreath on the door, snowman prop, small picket fence. Clear space above the roof for the thought bubble.

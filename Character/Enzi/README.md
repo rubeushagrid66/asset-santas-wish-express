@@ -19,3 +19,8 @@ kebab-case, e.g. `workshop-with-train-v1.png`, `santa-with-boot-v1.glb`. Version
 - Custom thematic icon/art for every action, interactive states where relevant (idle/hover/press/disabled)
 - Silhouette readable at small size (96px and 32px for icons)
 - Original work only, no copied assets
+
+## Delivered v1 (P0 style proof)
+- `enzi-v1.png/.svg` idle (holds a toy train), `enzi-happy-v1.png/.svg` reaction pose (arms up, train raised), `enzi-portrait-v1.png/.svg` 512 circle.
+- Choices: sky-blue beanie + scarf (gold pompom), gold jacket with a train patch on the chest, red mittens. Skin #A66A43, curly hair #2A1B14.
+- Side/back views and GLB not done in P0.

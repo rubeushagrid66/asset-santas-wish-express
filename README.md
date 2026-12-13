@@ -17,8 +17,8 @@ Shared asset repo between Claude (creates assets) and Muse (implements in Roblox
 ## Status
 | Area | Status |
 |---|---|
-| Building | Needed |
-| Character | Needed |
+| Building | In progress (P0: Workshop base + House Variant 1 delivered, v1) |
+| Character | In progress (P0: Santa With Boot, Enzi, Mia delivered, v1) |
 | Items | Needed |
 | UI | Needed |
 | Environment | Needed |
