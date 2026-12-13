@@ -8,19 +8,26 @@ Shared asset repo between Claude (creates assets) and Muse (implements in Roblox
 3. Muse pulls, implements in game, QA screenshot desktop / mobile landscape / mobile portrait.
 4. Status table below updated: Needed -> In progress -> Delivered -> Implemented -> Approved.
 
+> **Muse: read [`FOR_MUSE.md`](FOR_MUSE.md) first**, then `manifest.json`.
+
 ## Rules
 - English UI labels (international market). Characters Enzi (male) + Mia (female) always present.
-- Warm low-poly papercraft style, palette ink #2B2118 / red #D6362F / gold #F2B941 / cream #F6EFE0.
+- **Roblox blocky style** (chunky boxes, thick ink outline, light top band, dark bottom band, hard offset shadow); palette ink #2B2118 / red #D6362F / gold #F2B941 / cream #F6EFE0. The old papercraft art is in `Archive/papercraft/` and is not current.
 - Spacing proportional, no clipped strokes, strong contrast, custom thematic icons for every action.
 - Original assets only. Audio needs source/licence note.
 
 ## Status
 | Area | Status |
 |---|---|
-| Building | In progress (P0: Workshop base + House Variant 1 delivered, v1) |
-| Character | In progress (P0: Santa With Boot, Enzi, Mia delivered, v1) |
-| Items | Needed |
-| UI | Needed |
-| Environment | Needed |
+| UI icons (23) | Delivered v1 |
+| UI components (14) | Delivered v1 |
+| Items (30) | Delivered v1 |
+| Characters (52 files) | Delivered v1 |
+| Buildings (16) | Delivered v1 |
+| Environment (5) | Delivered v1 |
+| UI mockup boards (8 HTML) | Delivered v1 |
 | Audio | Needed |
-| Reference | Needed |
+| Textures | Needed |
+| Landmarks (Bell Tower, Bridge, Frozen Lake, Stable, Town Square Tree) | Needed |
+
+148 assets. Index: [`manifest.json`](manifest.json). Tokens: [`design-tokens.json`](design-tokens.json).
