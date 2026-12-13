@@ -11,6 +11,12 @@ renders are NOT in this set yet.
 Read `../../CLAUDE_BRIEF.md` first for what to generate. This folder is
 only "what it looks like now" so you never need the owner to screenshot.
 
+> Encoding note: the GitHub connector available to Muse only pushes
+> UTF-8 text, so each screenshot is committed as `<name>.png.b64`
+> (base64 of the PNG/JPEG bytes). Decode before viewing, e.g.
+> `base64 -d 01-roam-town-square-tree.png.b64 > 01.png`.
+> The index below lists the decoded names.
+
 ## Index
 
 | File | Screen | Notes |
